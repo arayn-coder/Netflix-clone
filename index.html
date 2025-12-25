@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background">
+        <nav>
+            <span>
+                <img style="width: 144px" src="assets/images/logo2.svg" alt="">
+            </span>
+            <div>
+                <button class="button1"><span class="lanLogo"><img src="assets/images/lanLogo.svg"
+                            alt=""></span>English<span style="margin-right: 3px;"><img src="assets/images/navbutton.svg"
+                            alt=""></span></button>
+                <button class="button2">Sign In</button>
+            </div>
+        </nav>
+        <div class="box"></div>
+        <div class="content">
+            <div class="weight">
+                <span>
+                    <h1>Unlimited movies, </h1>
+                </span>
+                <span>
+                    <h1>TV shows and more</h1>
+                </span>
+            </div>
+            <div class="content2">
+                <span>
+                    <h2>Starts at ₹149.Cancel at any time.</h2>
+                </span>
+            </div>
+
+            <span style="position: relative; margin-top: 20px;">
+                <h4>Ready to watch? Enter your email to create or restart your membership.</h4>
+            </span>
+            <div class="placeholder-btn">
+                <input type="text" placeholder="Email address">
+                <button class="btn-red">Get Started</button>
+            </div>
+        </div>
+    </div>
+    <div class="line"></div>
+
+    <div class="trending-container">
+        <h2>Treanding now</h2>
+
+        <div class="carousel">
+            <button class="slidbarButton prev" onclick="scrollLeft()">&#10094;</button>
+            <div class="scroll-wrapper">
+                <div class="movie-card"
+                    style="background-image: url(' https://i.pinimg.com/736x/a6/45/98/a645985144a48c1a1782de234b660e5a.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url(' https://i.pinimg.com/736x/d6/1c/01/d61c0121a3adfdbc0c172e181410e327.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/originals/0f/f5/c8/0ff5c83cb823e75b6cd7e7cad39f81e6.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url(' https://i.pinimg.com/736x/21/86/57/21865795dd77a39aa263fc4d31b768d6.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/9b/0b/8e/9b0b8e84f1a210028c3aea3045208f35.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/60/a9/03/60a903056e7bbaf94acb4b5aff7ed9e2.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/53/e4/cf/53e4cffec31c467e3ef89766fc13258f.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/a7/5f/58/a75f586ad4fd3db6d5d2870807e98c01.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/19/43/15/19431582ae8c6283e4911a236937867a.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/55/56/90/555690db9569573429574023eb83dcaf.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/e2/27/af/e227af5cb4e9a399b8d4419b535fc5b9.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/01/62/a2/0162a2732904fe0463b3186457ae59d0.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/80/30/f5/8030f5a1dcded026978ea81d93fa66b0.jpg');">
+                </div>
+                <div class="movie-card"
+                    style="background-image: url('https://i.pinimg.com/736x/1e/b8/a6/1eb8a690182de0960793c11ba1d58f2b.jpg');">
+                </div>
+            </div>
+            <button class="slidbarButton next" onclick="scrollRight()">&#10095;</button>
+        </div>
+    </div>
+
+    <div class="boxs-header">
+        <h2>More reason to join</h2>
+    </div>
+    <div class="boxs">
+        <div class="boxes">
+            <div class="box-content">
+                <h2 class="box-content-header">Enjoy on your TV</h2>
+                <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV,
+                    Blu-ray players and more</p>
+                <div class="boxes-img"><img src="assets/images/img1.png" alt=""></div>
+            </div>
+        </div>
+        <div class="boxes">
+            <div class="box-content">
+                <h2 class="box-content-header">Download your shows to watch offline</h2>
+                <p>Save your favourites easily and always have something to watch.</p>
+                <div class="boxes-img"><img src="assets/images/img2.png" alt=""></div>
+            </div>
+        </div>
+        <div class="boxes">
+            <div class="box-content">
+                <h2 class="box-content-header">Watch everywhere</h2>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+                <div class="boxes-img"><img src="assets/images/img3.png" alt=""></div>
+            </div>
+        </div>
+        <div class="boxes">
+            <div class="box-content">
+                <h2 class="box-content-header">Create profiles for kids</h2>
+                <p>Send kids on adventures with their favourite characters in a space made just for them — free with
+                    your membership.</p>
+                <div class="boxes-img"><img src="assets/images/img4.png" alt=""></div>
+            </div>
+        </div>
+    </div>
+
+    <section class="feq-que">
+        <h2>Frequently Asked Questions</h2>
+        <div class="feq-que-content">
+            <span>What is Netflix</span>
+            <span><img src="assets/images/plus.svg" alt=""></span>
+        </div>
+        <div class="feq-que-content">
+            <span>How much does Netflix cost?</span>
+            <span><img src="assets/images/plus.svg" alt=""></span>
+        </div>
+        <div class="feq-que-content">
+            <span>Where can I watch?</span>
+            <span><img src="assets/images/plus.svg" alt=""></span>
+        </div>
+        <div class="feq-que-content">
+            <span>How do I cancel?</span>
+            <span><img src="assets/images/plus.svg" alt=""></span>
+        </div>
+        <div class="feq-que-content">
+            <span>Is Netflix good for kids?</span>
+            <span><img src="assets/images/plus.svg" alt=""></span>
+        </div>
+    </section>
+    <div class="footer-btn">
+        <div class="title title-set">Ready to watch? Enter your email to create or restart your membership.</div>
+        <div class="placeholder-btn">
+            <input type="text" placeholder="Email address">
+            <button class="btn-red">Get Started</button>
+        </div>
+    </div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-content1">
+                <div class="footer-content1-header">Questions? Call <span>000-800-040-1843</span> </div>
+                <div class="footer-content1-list">
+                    <div class="footer-content1-list-item">FAQ</div>
+                    <div class="footer-content1-list-item">Help Centre</div>
+                    <div class="footer-content1-list-item">Account</div>
+                    <div class="footer-content1-list-item">Media Centre</div>
+                    <div class="footer-content1-list-item">Investor Relations</div>
+                    <div class="footer-content1-list-item">Jobs</div>
+                    <div class="footer-content1-list-item">Ways to Watch</div>
+                    <div class="footer-content1-list-item">Terms of Use</div>
+                    <div class="footer-content1-list-item">Privacy</div>
+                    <div class="footer-content1-list-item">Cookie Preferences</div>
+                    <div class="footer-content1-list-item">Corporate Information</div>
+                    <div class="footer-content1-list-item">Contact Us</div>
+                    <div class="footer-content1-list-item">Speed Test</div>
+                    <div class="footer-content1-list-item">Legal Notices</div>
+                    <div class="footer-content1-list-item">Netflix Originals</div>
+                </div>
+            </div>
+            <div class="footer-btn2">
+                <button class="button1"><span class="lanLogo"><img src="assets/images/lanLogo.svg"
+                    alt=""></span>English<span style="margin-right: 3px;"><img src="assets/images/navbutton.svg"
+                    alt=""></span></button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
